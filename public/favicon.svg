@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#12274E" />
+      <stop offset="55%" stop-color="#09152B" />
+      <stop offset="100%" stop-color="#050A14" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#20C9E8" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#3478F6" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#050A14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#20C9E8" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#3478F6" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#20C9E8" stop-opacity="0.6" />
+    </linearGradient>
+    <linearGradient id="topFacet" x1="120" y1="96" x2="392" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#D4F2FF" />
+    </linearGradient>
+    <linearGradient id="midBand" x1="112" y1="226" x2="400" y2="318" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#20C9E8" />
+      <stop offset="100%" stop-color="#3478F6" />
+    </linearGradient>
+    <linearGradient id="botBand" x1="112" y1="306" x2="400" y2="404" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3478F6" />
+      <stop offset="100%" stop-color="#6A5AE0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Deep midnight navy executive tile -->
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#bg)" />
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#glow)" />
+  <rect x="12" y="12" width="488" height="488" rx="108" stroke="url(#rim)" stroke-width="8" />
+
+  <!-- Top crisp isometric diamond prism (white) -->
+  <path
+    d="M256 104 L402 184 L256 264 L110 184 Z"
+    fill="url(#topFacet)"
+  />
+
+  <!-- Middle crisp chevron band (electric cyan to blue) -->
+  <path
+    d="M110 242 L256 322 L402 242 L402 284 L256 364 L110 284 Z"
+    fill="url(#midBand)"
+  />
+
+  <!-- Bottom crisp chevron band (blue to refined violet) -->
+  <path
+    d="M110 318 L256 398 L402 318 L402 356 L256 436 L110 356 Z"
+    fill="url(#botBand)"
+  />
+</svg>

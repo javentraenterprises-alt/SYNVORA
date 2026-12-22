@@ -1,0 +1,6 @@
+{
+  "name": "SYNVORA",
+  "description": "Smart Unified Network for Vision, Operations, Resources & Administration — Enterprise Institutional Management System by JAVENTRA Enterprises with Seven-Circle Cybersecurity, Nova AI, and Manasist AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

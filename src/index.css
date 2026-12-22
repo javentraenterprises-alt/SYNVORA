@@ -1,0 +1,492 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Outfit", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* SYNVORA Mandatory Futuristic HUD Palette */
+  --color-syn-obsidian: #070b14;
+  --color-syn-bg: #070b14;
+  --color-syn-bg-alt: #0b1220;
+  --color-syn-surface: #101b2d;
+  --color-syn-elevated: #14223a;
+  --color-syn-border: #1b3656;
+  --color-syn-border-glow: #00d9ff;
+  --color-syn-blue: #287bff;
+  --color-syn-cyan: #00d9ff;
+  --color-syn-violet: #875bff;
+  --color-syn-success: #1ef0a8;
+  --color-syn-warning: #f5b942;
+  --color-syn-error: #ff566e;
+  --color-syn-text: #f1f6ff;
+  --color-syn-muted: #91a4bd;
+}
+
+:root {
+  --syn-bg: #f4f7fc;
+  --syn-bg-alt: #eaf0f8;
+  --syn-surface: #ffffff;
+  --syn-elevated: #f8fafd;
+  --syn-border: #d6e0ee;
+  --syn-text: #0b1220;
+  --syn-muted: #4b5c75;
+  --syn-blue: #287bff;
+  --syn-cyan: #00a8c8;
+  --syn-violet: #875bff;
+}
+
+.dark {
+  --syn-bg: #070b14;
+  --syn-bg-alt: #0b1220;
+  --syn-surface: #101b2d;
+  --syn-elevated: #14223a;
+  --syn-border: #1b3656;
+  --syn-text: #f1f6ff;
+  --syn-muted: #91a4bd;
+  --syn-blue: #287bff;
+  --syn-cyan: #00d9ff;
+  --syn-violet: #875bff;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #070b14;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #00d9ff;
+    outline-offset: 2px;
+  }
+
+  input, select, textarea {
+    font-family: var(--font-sans);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* ============================================================================
+   JARVIS HOLOGRAPHIC HUD PANEL SYSTEM
+   ============================================================================ */
+.syn-panel-dark,
+.hud-panel {
+  position: relative;
+  background: linear-gradient(165deg, rgba(16, 27, 45, 0.94) 0%, rgba(7, 13, 24, 0.97) 100%);
+  border: 1px solid rgba(0, 217, 255, 0.24);
+  border-radius: 14px;
+  box-shadow:
+    inset 0 1px 0 rgba(0, 217, 255, 0.14),
+    inset 0 0 24px rgba(0, 217, 255, 0.03),
+    0 16px 36px -22px rgba(0, 0, 0, 0.88);
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.hud-panel:hover {
+  border-color: rgba(0, 217, 255, 0.44);
+  box-shadow:
+    inset 0 1px 0 rgba(0, 217, 255, 0.24),
+    0 0 22px -14px rgba(0, 217, 255, 0.30),
+    0 18px 40px -22px rgba(0, 0, 0, 0.90);
+}
+
+.syn-panel-elevated-dark,
+.hud-panel-glow {
+  position: relative;
+  background:
+    radial-gradient(480px circle at 50% 0%, rgba(0, 217, 255, 0.10), transparent 60%),
+    linear-gradient(165deg, rgba(16, 30, 52, 0.96) 0%, rgba(7, 13, 24, 0.98) 100%);
+  border: 1px solid rgba(0, 217, 255, 0.38);
+  border-radius: 14px;
+  box-shadow:
+    inset 0 1px 0 rgba(0, 217, 255, 0.24),
+    inset 0 0 32px rgba(0, 217, 255, 0.05),
+    0 0 30px -18px rgba(0, 217, 255, 0.32),
+    0 20px 44px -24px rgba(0, 0, 0, 0.90);
+}
+
+.syn-panel-light {
+  background-color: #ffffff;
+  border: 1px solid #d6e0ee;
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(11, 18, 32, 0.04), 0 14px 32px -20px rgba(15, 23, 42, 0.14);
+}
+
+/* Holographic Hero / Centerpiece Radial Frame */
+.synvora-radial-hero {
+  position: relative;
+  background:
+    radial-gradient(640px circle at 50% 42%, rgba(0, 217, 255, 0.14), transparent 60%),
+    radial-gradient(500px circle at 10% 10%, rgba(40, 123, 255, 0.18), transparent 56%),
+    radial-gradient(460px circle at 90% 90%, rgba(135, 91, 255, 0.12), transparent 60%),
+    linear-gradient(165deg, rgba(11, 21, 38, 0.96) 0%, rgba(7, 11, 20, 0.99) 100%);
+  border: 1px solid rgba(0, 217, 255, 0.32);
+  box-shadow:
+    inset 0 1px 0 rgba(0, 217, 255, 0.22),
+    inset 0 0 38px rgba(0, 217, 255, 0.05),
+    0 0 36px -22px rgba(0, 217, 255, 0.30),
+    0 24px 52px -28px rgba(0, 0, 0, 0.92);
+}
+
+.synvora-radial-ai {
+  position: relative;
+  background:
+    radial-gradient(560px circle at 14% 0%, rgba(135, 91, 255, 0.22), transparent 58%),
+    radial-gradient(500px circle at 92% 15%, rgba(0, 217, 255, 0.15), transparent 56%),
+    linear-gradient(165deg, rgba(14, 24, 44, 0.96) 0%, rgba(7, 11, 20, 0.99) 100%);
+  border: 1px solid rgba(135, 91, 255, 0.42);
+  box-shadow:
+    inset 0 1px 0 rgba(199, 183, 255, 0.2),
+    0 0 34px -18px rgba(135, 91, 255, 0.34);
+}
+
+/* Precision HUD Chamfered Corner Brackets */
+.syn-hud-corners {
+  position: relative;
+}
+
+.syn-hud-corners::before,
+.syn-hud-corners::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.syn-hud-corners::before {
+  top: 0;
+  left: 0;
+  border-top: 2px solid #00d9ff;
+  border-left: 2px solid #00d9ff;
+  border-top-left-radius: 14px;
+  box-shadow: -1px -1px 8px -2px rgba(0, 217, 255, 0.45);
+}
+
+.syn-hud-corners::after {
+  bottom: 0;
+  right: 0;
+  border-bottom: 2px solid #00d9ff;
+  border-right: 2px solid #00d9ff;
+  border-bottom-right-radius: 14px;
+  box-shadow: 1px 1px 8px -2px rgba(0, 217, 255, 0.45);
+}
+
+/* HUD 4-corner micro brackets for hero / globe frames */
+.hud-frame-quad {
+  position: relative;
+}
+.hud-frame-quad::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  pointer-events: none;
+  border-radius: inherit;
+  background:
+    linear-gradient(#00d9ff, #00d9ff) top left / 18px 2px no-repeat,
+    linear-gradient(#00d9ff, #00d9ff) top left / 2px 18px no-repeat,
+    linear-gradient(#00d9ff, #00d9ff) top right / 18px 2px no-repeat,
+    linear-gradient(#00d9ff, #00d9ff) top right / 2px 18px no-repeat,
+    linear-gradient(#00d9ff, #00d9ff) bottom left / 18px 2px no-repeat,
+    linear-gradient(#00d9ff, #00d9ff) bottom left / 2px 18px no-repeat,
+    linear-gradient(#00d9ff, #00d9ff) bottom right / 18px 2px no-repeat,
+    linear-gradient(#00d9ff, #00d9ff) bottom right / 2px 18px no-repeat;
+  opacity: 0.72;
+  z-index: 4;
+}
+
+/* Digital coordinate grids, circuit texture & subtle scanlines */
+.synvora-hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(0, 217, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(40, 123, 255, 0.05) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.syn-circuit-bg {
+  background-image:
+    radial-gradient(circle at 21px 21px, rgba(0, 217, 255, 0.14) 1.2px, transparent 1.2px),
+    linear-gradient(to right, rgba(0, 217, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(40, 123, 255, 0.045) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.hud-scanlines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 217, 255, 0.025) 0px,
+    rgba(0, 217, 255, 0.025) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+
+.syn-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(40, 123, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(40, 123, 255, 0.045) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Luminous cyan glow button */
+.syn-btn-primary {
+  background: linear-gradient(135deg, #0077ff 0%, #287bff 42%, #00d9ff 100%);
+  color: #040914;
+  font-weight: 700;
+  box-shadow:
+    0 0 22px -4px rgba(0, 217, 255, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms ease, filter 180ms ease;
+}
+
+.syn-btn-primary:hover:not(:disabled) {
+  filter: brightness(1.1);
+  box-shadow:
+    0 0 32px -2px rgba(0, 217, 255, 0.85),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  transform: translateY(-1px);
+}
+
+.syn-btn-primary:active:not(:disabled) {
+  transform: translateY(0px);
+}
+
+.syn-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Beveled HUD Secondary Action / Quick Command Button */
+.hud-quick-btn {
+  background: linear-gradient(135deg, rgba(16, 32, 54, 0.9) 0%, rgba(10, 20, 36, 0.95) 100%);
+  border: 1px solid rgba(0, 217, 255, 0.28);
+  color: #f1f6ff;
+  box-shadow: inset 0 1px 0 rgba(0, 217, 255, 0.14);
+  transition: all 180ms ease;
+}
+
+.hud-quick-btn:hover {
+  border-color: rgba(0, 217, 255, 0.72);
+  background: linear-gradient(135deg, rgba(0, 217, 255, 0.16) 0%, rgba(40, 123, 255, 0.14) 100%);
+  box-shadow: 0 0 18px -4px rgba(0, 217, 255, 0.45), inset 0 1px 0 rgba(0, 217, 255, 0.28);
+}
+
+/* Holographic Voice / Command Dock Pill */
+.hud-dock-pill {
+  background:
+    radial-gradient(280px circle at 50% 50%, rgba(0, 217, 255, 0.24), transparent 72%),
+    linear-gradient(180deg, rgba(11, 24, 44, 0.95) 0%, rgba(6, 12, 24, 0.98) 100%);
+  border: 1.5px solid rgba(0, 217, 255, 0.65);
+  box-shadow:
+    0 0 32px -4px rgba(0, 217, 255, 0.48),
+    inset 0 0 24px rgba(0, 217, 255, 0.14);
+}
+
+.hud-dock-pill:hover {
+  border-color: #00d9ff;
+  box-shadow:
+    0 0 42px -2px rgba(0, 217, 255, 0.72),
+    inset 0 0 30px rgba(0, 217, 255, 0.22);
+}
+
+/* Glowing cyan text */
+.hud-glow-text {
+  text-shadow: 0 0 18px rgba(0, 217, 255, 0.55), 0 0 38px rgba(0, 217, 255, 0.25);
+}
+
+/* Backward-compatible surface helpers */
+.synvora-surface-dark {
+  background: linear-gradient(165deg, rgba(16, 27, 45, 0.94) 0%, rgba(7, 13, 24, 0.97) 100%);
+  border: 1px solid rgba(0, 217, 255, 0.22);
+  box-shadow: inset 0 1px 0 rgba(0, 217, 255, 0.12), 0 14px 32px -22px rgba(0, 0, 0, 0.85);
+}
+
+.synvora-surface-light {
+  background-color: #ffffff;
+  border: 1px solid #d6e0ee;
+  box-shadow: 0 1px 2px rgba(11, 18, 32, 0.04), 0 12px 28px -18px rgba(15, 23, 42, 0.14);
+}
+
+/* ============================================================================
+   KEYFRAME ANIMATIONS
+   ============================================================================ */
+@keyframes synvora-orbit-cw {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes synvora-orbit-ccw {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes synvora-pulse-soft {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+
+@keyframes synvora-fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes synvora-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes synvora-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes synvora-drift {
+  0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.28; }
+  50% { transform: translate3d(12px, -18px, 0); opacity: 0.82; }
+}
+
+@keyframes synvora-sweep {
+  0% { transform: translateY(-100%); opacity: 0; }
+  20% { opacity: 0.6; }
+  80% { opacity: 0.6; }
+  100% { transform: translateY(320%); opacity: 0; }
+}
+
+@keyframes hud-waveform {
+  0%, 100% { transform: scaleY(0.28); opacity: 0.55; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+
+@keyframes hud-ring-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.7; }
+  50% { transform: scale(1.06); opacity: 1; }
+}
+
+.animate-orbit-cw {
+  animation: synvora-orbit-cw 64s linear infinite;
+  transform-origin: center;
+}
+
+.animate-orbit-ccw {
+  animation: synvora-orbit-ccw 84s linear infinite;
+  transform-origin: center;
+}
+
+.animate-orbit-slow {
+  animation: synvora-orbit-cw 110s linear infinite;
+  transform-origin: center;
+}
+
+.animate-synvora-scan {
+  animation: synvora-pulse-soft 2.2s ease-in-out infinite;
+}
+
+.animate-fade-up {
+  animation: synvora-fade-up 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-float-subtle {
+  animation: synvora-float 6s ease-in-out infinite;
+}
+
+.animate-hud-sweep {
+  animation: synvora-sweep 5.5s linear infinite;
+}
+
+.animate-hud-ring {
+  animation: hud-ring-pulse 3.2s ease-in-out infinite;
+}
+
+.hud-wave-bar {
+  transform-origin: center;
+  animation: hud-waveform 1.35s ease-in-out infinite;
+}
+
+.synvora-skeleton {
+  background: linear-gradient(90deg, rgba(16, 27, 45, 0.65) 25%, rgba(0, 217, 255, 0.16) 50%, rgba(16, 27, 45, 0.65) 75%);
+  background-size: 200% 100%;
+  animation: synvora-shimmer 1.5s linear infinite;
+}
+
+.synvora-skeleton-light {
+  background: linear-gradient(90deg, rgba(220, 229, 242, 0.6) 25%, rgba(241, 246, 253, 0.95) 50%, rgba(220, 229, 242, 0.6) 75%);
+  background-size: 200% 100%;
+  animation: synvora-shimmer 1.5s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-orbit-cw,
+  .animate-orbit-ccw,
+  .animate-orbit-slow,
+  .animate-synvora-scan,
+  .animate-fade-up,
+  .animate-float-subtle,
+  .animate-hud-sweep,
+  .animate-hud-ring,
+  .hud-wave-bar,
+  .synvora-skeleton,
+  .synvora-skeleton-light {
+    animation: none;
+  }
+}
+
+/* Glowing cyan HUD scrollbars */
+.synvora-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.synvora-scroll::-webkit-scrollbar-track {
+  background: rgba(7, 11, 20, 0.4);
+}
+
+.synvora-scroll::-webkit-scrollbar-thumb {
+  background: rgba(0, 217, 255, 0.30);
+  border-radius: 3px;
+}
+
+.synvora-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 217, 255, 0.65);
+}
+
+/* Prevent jarring white browser focus outlines on tapped Recharts SVG nodes */
+.recharts-wrapper,
+.recharts-wrapper *,
+.recharts-surface,
+.recharts-surface:focus,
+.recharts-surface:focus-visible {
+  outline: none !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}

@@ -1,0 +1,905 @@
+SYNVORA — COMPLETE SYSTEM AUDIT, SECURITY, OWNER CONSOLE, AUTHENTICATION & PRODUCTION-READINESS UPGRADE
+
+I want you to perform a comprehensive technical, functional, security, usability, and quality audit of the entire SYNVORA application.
+
+SYNVORA is intended to become a real commercial software platform used by actual institutions, administrators, staff, students, and owners. It must operate reliably in real-world conditions.
+
+This is not a demo website. Treat it as a serious production SaaS application.
+
+Do not simply inspect the homepage. Examine the entire application, every module, every workflow, every database interaction, every authentication process, every administrative feature, and every user-facing screen.
+
+The objective is to identify and eliminate existing problems, complete unfinished functionality, strengthen security, improve the Owner Console, and ensure that the entire platform is understandable and easy to use.
+
+PART 1 — COMPLETE APPLICATION AUDIT AND ERROR CORRECTION
+
+Perform a complete audit of the existing application before making corrections.
+
+1.1 Technical error detection
+
+Inspect the entire codebase and identify:
+
+- JavaScript and TypeScript errors.
+- React rendering errors.
+- Console warnings and errors.
+- Broken component imports.
+- Missing dependencies.
+- Incorrect function references.
+- Invalid database queries.
+- API failures.
+- Authentication failures.
+- Authorization problems.
+- Incorrect state management.
+- Memory leaks.
+- Broken navigation.
+- Incorrect routing.
+- Missing error handling.
+- Invalid form submissions.
+- Unhandled exceptions.
+- Responsive layout problems.
+- Performance bottlenecks.
+- Broken integrations.
+- Incomplete features.
+
+Fix every confirmed issue.
+
+Do not hide errors simply to make the interface appear functional. Correct the underlying causes.
+
+1.2 Page-by-page verification
+
+Visit every available page and module.
+
+Verify that:
+
+- Pages load successfully.
+- Buttons perform their intended actions.
+- Forms submit correctly.
+- Search functions return relevant results.
+- Filters work correctly.
+- Dropdowns open and close properly.
+- Modals function correctly.
+- Navigation links lead to the correct destinations.
+- Tables display accurate information.
+- Charts use actual application data.
+- Notifications appear correctly.
+- Loading states work properly.
+- Empty states are handled professionally.
+- Error messages are understandable.
+
+No page should contain broken controls, unexplained blank sections, unfinished placeholders, or nonfunctional elements.
+
+1.3 Database consistency
+
+Audit all database operations.
+
+Check:
+
+- Data creation.
+- Data retrieval.
+- Data updates.
+- Data deletion.
+- Relationships between records.
+- Duplicate records.
+- Missing required fields.
+- Invalid data formats.
+- Database constraints.
+- Tenant isolation.
+- Data integrity.
+
+Implement appropriate database constraints and validation.
+
+Ensure that deleting or updating one record does not accidentally damage unrelated records.
+
+1.4 Fix all incomplete functionality
+
+Identify features that currently appear functional but are only visual demonstrations.
+
+Replace fake interactions with real implementations.
+
+Examples:
+
+- A Save button must actually save information.
+- A Delete button must actually delete the authorized record.
+- A Search button must search real records.
+- An Export button must generate an actual export.
+- A notification must represent a real event.
+- A dashboard statistic must reflect actual database information.
+- A payment status must reflect the actual payment record.
+
+Do not leave fake functionality, sample responses, or misleading success messages.
+
+PART 2 — ADD PROFESSIONAL DETAILING AND DEEPER FUNCTIONALITY
+
+Improve the depth and completeness of the entire application.
+
+Every module must be thoughtfully designed for real institutional operations.
+
+2.1 Students Management
+
+Provide:
+
+- Complete student profiles.
+- Unique student identification numbers.
+- Admission information.
+- Personal details.
+- Guardian information.
+- Contact information.
+- Academic history.
+- Class and section assignment.
+- Attendance history.
+- Examination results.
+- Fee history.
+- Documents and attachments.
+- Student status.
+- Profile update history.
+
+Provide advanced search, filtering, sorting, and student record management.
+
+2.2 Staff and HR Management
+
+Provide:
+
+- Complete employee profiles.
+- Unique employee IDs.
+- Department assignment.
+- Job designation.
+- Employment history.
+- Joining dates.
+- Attendance records.
+- Leave applications.
+- Salary information.
+- Payroll history.
+- Documents.
+- Employment status.
+- Performance records where applicable.
+
+Restrict confidential employee information to authorized users.
+
+2.3 Attendance Management
+
+Provide:
+
+- Daily attendance.
+- Class-wise attendance.
+- Student-wise attendance.
+- Staff attendance.
+- Present, absent, late, and leave statuses.
+- Attendance correction requests.
+- Attendance reports.
+- Monthly summaries.
+- Attendance percentages.
+- Authorized manual corrections.
+- Complete correction history.
+
+Prevent unauthorized attendance modifications.
+
+2.4 Academics and Examinations
+
+Provide:
+
+- Academic years.
+- Classes.
+- Sections.
+- Subjects.
+- Subject assignments.
+- Examination schedules.
+- Marks entry.
+- Grade calculation.
+- Result publishing.
+- Report cards.
+- Academic progress.
+- Student performance analytics.
+
+Ensure that grading calculations are accurate and configurable.
+
+2.5 Fees and Finance
+
+Provide:
+
+- Fee structures.
+- Individual student fee records.
+- Invoices.
+- Payment records.
+- Outstanding balances.
+- Discounts.
+- Scholarships.
+- Late fees.
+- Receipts.
+- Payment history.
+- Financial reports.
+- Payment status tracking.
+
+Use accurate financial calculations and maintain an audit trail for financial changes.
+
+Never represent a payment as successful until the payment provider or authorized financial process confirms it.
+
+2.6 Reports and Analytics
+
+Develop a comprehensive reporting system.
+
+Include:
+
+- Student reports.
+- Staff reports.
+- Attendance reports.
+- Financial reports.
+- Examination reports.
+- Fee collection reports.
+- Institutional performance.
+- Date-based filtering.
+- Class-based filtering.
+- Downloadable PDF and spreadsheet reports.
+
+All reports must use actual authorized data.
+
+PART 3 — COMPLETE OWNER CONSOLE TRANSFORMATION
+
+The Owner Console is one of the most important parts of SYNVORA.
+
+Currently, it is too simple and not sufficiently intuitive. I want it transformed into a professional SaaS management command center.
+
+The owner should be able to understand the entire platform and manage its operations without confusion.
+
+3.1 Owner Console Dashboard
+
+Create a comprehensive dashboard showing:
+
+- Total registered institutions.
+- Active institutions.
+- Suspended institutions.
+- Pending institution registrations.
+- Total users.
+- Active users.
+- New registrations.
+- Subscription statistics.
+- Monthly recurring revenue, if billing data is available.
+- Total revenue.
+- Failed payments.
+- Expiring subscriptions.
+- System health.
+- Database health.
+- Authentication activity.
+- Recent security events.
+- Recent administrative activities.
+- Support requests.
+
+Display the information through premium statistics cards, clear graphs, organized tables, and meaningful status indicators.
+
+Every statistic must be calculated from actual database records.
+
+Do not generate artificial numbers.
+
+3.2 Institution Management
+
+Create a dedicated institution management center.
+
+The owner should be able to:
+
+- View all registered institutions.
+- Search institutions.
+- Filter by status.
+- View complete institution profiles.
+- View registration dates.
+- View subscription information.
+- View user counts.
+- View institution activity.
+- Activate an institution.
+- Suspend an institution.
+- Reactivate an institution.
+- Review registration requests.
+- Manage institution subscription plans.
+- View institution usage statistics.
+
+Before performing sensitive actions, display a confirmation dialog.
+
+Record every important action in the audit log.
+
+3.3 User Management
+
+Create a complete user management center.
+
+The owner should be able to:
+
+- View registered users.
+- Search by name or email.
+- View user registration dates.
+- View account verification status.
+- View assigned institution.
+- View account roles.
+- View account status.
+- View last login information, where available.
+- Suspend or reactivate accounts.
+- Review suspicious account activity.
+- View account creation history.
+
+Never display users' passwords.
+
+Do not allow the owner to impersonate users without a separately designed, explicitly authorized, audited support workflow.
+
+3.4 Subscription Management
+
+Build a proper subscription management section.
+
+Include:
+
+- Available subscription plans.
+- Plan descriptions.
+- Pricing.
+- Billing periods.
+- Subscription status.
+- Start dates.
+- Expiration dates.
+- Renewal information.
+- Payment history.
+- Failed payment information.
+- Plan changes.
+- Grace periods.
+- Subscription cancellation.
+
+The owner must be able to understand which institutions are subscribed to which plans.
+
+Any subscription changes must be recorded.
+
+3.5 Owner Settings
+
+Create an organized settings center with categories:
+
+1. General Settings.
+2. Platform Branding.
+3. Authentication Settings.
+4. Security Settings.
+5. Email Settings.
+6. Subscription Settings.
+7. Notification Settings.
+8. System Configuration.
+9. Backup and Recovery.
+10. Audit Logs.
+11. Maintenance Settings.
+
+Every setting must have a clear explanation.
+
+Provide appropriate validation, confirmation, and save indicators.
+
+Never expose secret API keys, private credentials, or sensitive environment variables in the frontend.
+
+3.6 System Monitoring
+
+Add a dedicated system monitoring section.
+
+Display:
+
+- Application availability.
+- Backend health.
+- Database connectivity.
+- Authentication service health.
+- Email delivery status.
+- API response status.
+- Failed background jobs.
+- Recent errors.
+- Service incidents.
+
+Clearly distinguish between operational, degraded, and unavailable services.
+
+Do not display a service as healthy unless it has actually been checked.
+
+3.7 Audit Logs
+
+Create a comprehensive audit log system.
+
+Record:
+
+- Account creation.
+- Login events.
+- Failed login attempts.
+- Password changes.
+- Email verification.
+- Role changes.
+- Institution activation.
+- Institution suspension.
+- Subscription changes.
+- Sensitive administrative operations.
+- Security-related events.
+
+Each record should include:
+
+- Event type.
+- Date and time.
+- Performing user.
+- Relevant institution.
+- Action description.
+- Result.
+- Relevant metadata.
+
+Protect audit logs against unauthorized modification.
+
+3.8 Make Owner Console Easy to Understand
+
+This is extremely important.
+
+The Owner Console should not feel like a complicated technical control panel.
+
+Create:
+
+- Clearly named navigation sections.
+- Logical menu grouping.
+- Searchable navigation.
+- Helpful descriptions.
+- Tooltips.
+- Clear status labels.
+- Confirmation dialogs.
+- Helpful empty states.
+- Contextual instructions.
+- Consistent action buttons.
+- Clear success and error messages.
+- Breadcrumb navigation.
+- Organized tables.
+- Easy-to-understand charts.
+
+For example, instead of showing confusing technical statuses, explain them in understandable language.
+
+Every important action should clearly communicate what it does and what its consequences are.
+
+Create a helpful Owner Console overview explaining how to use each major section.
+
+PART 4 — REAL GOOGLE AUTHENTICATION AND ACCOUNT SECURITY
+
+This section is mandatory.
+
+I want SYNVORA to accept genuine Google accounts through Google's official authentication system.
+
+The objective is to prevent fake identities, fabricated email addresses, and unauthorized account creation.
+
+4.1 Official Google Sign-In
+
+Implement Google Sign-In using the official Google Identity Services or a properly configured authentication provider such as Firebase Authentication.
+
+Users should be able to:
+
+1. Select Continue with Google.
+2. Be redirected to Google's official authentication interface or receive the official Google sign-in experience.
+3. Select their Google account.
+4. Complete Google's authentication process.
+5. Return to SYNVORA after successful verification.
+6. Have their identity verified by the backend.
+7. Enter their SYNVORA account if authorized.
+
+IMPORTANT:
+
+Never create a form asking users to enter their Google password directly into SYNVORA.
+
+Never store or transmit Google passwords through SYNVORA.
+
+Google must handle the password authentication process.
+
+4.2 Verify Genuine Google Identity
+
+Do not trust an email address merely because a user types it into a registration form.
+
+The backend must validate the Google authentication token.
+
+Verify:
+
+- Token signature.
+- Token issuer.
+- Intended audience/client ID.
+- Expiration.
+- Token validity.
+- Google account identity.
+- Verified email claim.
+
+Use Google's stable account identifier (subject/sub) as the external identity key.
+
+Never rely on the user's email address alone to establish identity.
+
+Only accept a Google identity after successful server-side verification.
+
+Reject invalid, expired, altered, or improperly issued authentication tokens.
+
+4.3 Email Verification
+
+Only treat an email address as verified when the authentication provider supplies a valid, trusted verification status.
+
+For accounts created using email and password instead of Google:
+
+- Send a verification email.
+- Require users to verify their email.
+- Prevent access to protected functionality until verification is completed, according to the application's authentication policy.
+- Provide secure resend verification functionality.
+- Provide a clear verification status.
+
+Do not allow users to bypass verification by changing frontend data.
+
+4.4 Secure Account Registration
+
+Create a proper registration process.
+
+Collect only necessary information, such as:
+
+- Full name.
+- Verified email address.
+- Institution name, where applicable.
+- Account type.
+- Required registration details.
+
+Before creating an account:
+
+- Check whether the identity already exists.
+- Prevent duplicate account creation.
+- Validate required information.
+- Check registration eligibility.
+- Apply appropriate account limits.
+- Assign the correct initial role.
+- Record the registration event.
+
+Never automatically grant Owner or Super Admin privileges to newly registered users.
+
+4.5 Account Security
+
+Implement:
+
+- Secure session management.
+- Secure authentication cookies where applicable.
+- Short-lived access tokens.
+- Safe refresh token rotation.
+- Session expiration.
+- Logout functionality.
+- Logout from all devices where supported.
+- Rate limiting.
+- Login attempt protection.
+- Suspicious activity detection.
+- Secure password reset for email/password accounts.
+- Multi-factor authentication support for privileged accounts.
+- Server-side authorization checks.
+
+Use HTTPS for all authentication and sensitive application traffic.
+
+4.6 Role-Based Access Control
+
+Implement strict role-based access control.
+
+Define appropriate roles, such as:
+
+- Platform Owner.
+- Institution Administrator.
+- Principal.
+- Teacher.
+- Accountant.
+- HR Manager.
+- Student.
+- Parent or Guardian.
+
+Each role must have clearly defined permissions.
+
+A user must never be able to access another role's restricted features simply by modifying a URL, frontend state, or API request.
+
+Verify authorization on the backend for every protected operation.
+
+4.7 Institution Data Isolation
+
+SYNVORA is a multi-institution platform.
+
+Each institution must have isolated data access.
+
+For example:
+
+- Institution A must never access Institution B's student records.
+- Teachers must only access authorized academic records.
+- Accountants must only access permitted financial information.
+- Students must only access their own permitted information.
+- Parents must only access information linked to their authorized children.
+
+Enforce tenant isolation in the database and backend authorization layer.
+
+Do not rely on frontend filtering for security.
+
+PART 5 — AUTOMATIC SYNVORA WELCOME EMAILS
+
+Every successfully registered user should receive a professional welcome email from SYNVORA.
+
+Implement a real email delivery system using a trusted email provider through a secure backend.
+
+Do not simulate email delivery or display a success message unless the email provider confirms acceptance of the message.
+
+5.1 Welcome Email Automation
+
+When a new account is successfully created:
+
+1. Create the account.
+2. Verify the authentication identity.
+3. Save the account in the database.
+4. Assign the correct role.
+5. Create the necessary institution relationship, if applicable.
+6. Trigger the welcome email.
+7. Record the email delivery attempt.
+8. Display the account creation result.
+
+Prevent duplicate welcome emails when registration requests are retried.
+
+Use a reliable background job or email queue where appropriate.
+
+5.2 SYNVORA Welcome Email Design
+
+Create a premium branded email.
+
+Email subject:
+
+Welcome to SYNVORA — Your Journey Starts Here!
+
+Email content:
+
+Hello {{user_name}},
+
+Welcome to SYNVORA!
+
+We're delighted to have you join our growing community.
+
+Your account has been successfully created, and you're now part of a smarter, more connected institutional management experience.
+
+SYNVORA is designed to simplify everyday operations, organize institutional information, improve communication, and help institutions manage their activities more efficiently.
+
+With SYNVORA, you can explore the tools and features available to your account and make your institutional workflow more organized and productive.
+
+Your Account Details:
+
+Name: {{user_name}}
+
+Email: {{verified_email}}
+
+Account Type: {{account_type}}
+
+Institution: {{institution_name_if_applicable}}
+
+Getting Started:
+
+1. Sign in to your SYNVORA account.
+2. Complete your profile.
+3. Explore the features available to your role.
+4. Configure your preferences.
+5. Start using SYNVORA.
+
+Your account security is important to us. Never share your password or verification codes with anyone.
+
+If you need assistance, contact our official support team.
+
+Thank you for choosing SYNVORA.
+
+Welcome aboard!
+
+The SYNVORA Team
+
+Intelligence. Organization. Progress.
+
+5.3 Email Verification Email
+
+For accounts requiring email verification, send a separate verification email.
+
+Subject:
+
+Verify Your Email Address — SYNVORA
+
+Include:
+
+- User's name.
+- Clear explanation of the verification requirement.
+- A secure verification link.
+- An expiration time.
+- Instructions if the user did not request registration.
+
+Verification links must use secure, single-use tokens with appropriate expiration.
+
+Do not mark the email as verified until the backend confirms successful verification.
+
+5.4 Other Automated Emails
+
+Build a professional email notification system for:
+
+- Successful account registration.
+- Email verification.
+- Password reset.
+- Password change confirmation.
+- New login alerts when appropriate.
+- Important account security events.
+- Institution registration approval.
+- Institution registration rejection.
+- Subscription activation.
+- Subscription renewal.
+- Subscription expiration reminders.
+- Payment confirmation.
+- Important platform announcements.
+
+Only send emails when the corresponding event actually occurs.
+
+Respect user notification preferences and applicable email regulations.
+
+5.5 Email Branding
+
+All emails should use a consistent SYNVORA identity.
+
+Include:
+
+- SYNVORA logo.
+- Premium dark navy and cyan branding.
+- Professional typography.
+- Clear headings.
+- Properly formatted content.
+- Responsive email layout.
+- Official support contact information.
+- Appropriate footer.
+- Unsubscribe controls for non-essential marketing emails.
+
+Use a verified sending domain and configure SPF, DKIM, and DMARC.
+
+Never expose email provider credentials in frontend code.
+
+PART 6 — DATABASE, BACKUPS AND RECOVERY
+
+Implement professional data protection practices.
+
+- Automated database backups.
+- Backup retention policies.
+- Secure backup storage.
+- Backup monitoring.
+- Restore procedures.
+- Database migration management.
+- Data validation.
+- Transaction safety.
+- Recovery testing.
+
+Do not claim that backups are working until a successful backup has been verified.
+
+Test restoration in a safe environment.
+
+PART 7 — PERFORMANCE AND RELIABILITY
+
+Improve the overall performance of SYNVORA.
+
+Implement:
+
+- Efficient database queries.
+- Appropriate database indexes.
+- Pagination for large datasets.
+- Lazy loading where appropriate.
+- Image optimization.
+- Code splitting.
+- Caching where appropriate.
+- Efficient API requests.
+- Background processing for heavy tasks.
+- Proper error handling.
+- Reliable loading states.
+
+Ensure that the application remains responsive when institutions have thousands of users and large datasets.
+
+Do not compromise data accuracy for performance.
+
+PART 8 — USER EXPERIENCE AND PROFESSIONAL DETAILING
+
+Improve the usability of the entire platform.
+
+Every screen should explain itself.
+
+Add:
+
+- Helpful page descriptions.
+- Clear field labels.
+- Examples in complex forms.
+- Required field indicators.
+- Validation messages.
+- Confirmation before destructive actions.
+- Success notifications.
+- Error explanations.
+- Helpful tooltips.
+- Consistent date and currency formatting.
+- Search and filter functionality.
+- Clear pagination.
+- Keyboard accessibility.
+- Appropriate accessibility labels.
+
+Avoid technical terminology where ordinary language would be easier to understand.
+
+Make SYNVORA understandable even for users who are not technically experienced.
+
+PART 9 — PRODUCTION SECURITY TESTING
+
+Perform a security audit covering:
+
+- Authentication bypass.
+- Unauthorized role escalation.
+- Fake identity registration.
+- Expired and invalid tokens.
+- Session manipulation.
+- Cross-institution data access.
+- Insecure database access.
+- Injection vulnerabilities.
+- Cross-site scripting.
+- Cross-site request forgery where applicable.
+- Insecure direct object references.
+- Sensitive information exposure.
+- Weak API authorization.
+- Excessive login attempts.
+- Password reset vulnerabilities.
+- Email verification bypass.
+- File upload vulnerabilities.
+- Misconfigured security headers.
+- Exposed API keys and secrets.
+
+Correct confirmed vulnerabilities.
+
+Use safe, authorized testing methods against the application.
+
+PART 10 — FINAL END-TO-END VERIFICATION
+
+After implementing the improvements, test the entire application using real test accounts and a safe test environment.
+
+Test these complete workflows:
+
+1. A new user registers through Google.
+2. Google authentication succeeds.
+3. The backend validates the identity.
+4. The account is created correctly.
+5. The correct role is assigned.
+6. The welcome email is triggered.
+7. The user can sign in again.
+8. An unverified or invalid identity cannot bypass authentication requirements.
+9. A user cannot access another institution's data.
+10. An unauthorized user cannot access the Owner Console.
+11. The owner can manage institutions.
+12. The owner can manage users.
+13. The owner can manage subscriptions.
+14. The owner can review audit logs.
+15. Email verification works.
+16. Password reset works for supported account types.
+17. Logout and session expiration work.
+18. Important actions generate appropriate audit records.
+19. Database operations work correctly.
+20. The application works properly on mobile and desktop.
+
+Test successful cases as well as failure cases.
+
+Do not use real customers' data for destructive testing.
+
+PART 11 — FINAL ACCEPTANCE REQUIREMENTS
+
+SYNVORA must meet these requirements before being considered production-ready:
+
+- No known critical security vulnerabilities.
+- No unresolved critical application errors.
+- No fake authentication.
+- No frontend-only security checks.
+- No unauthorized Owner Console access.
+- No cross-institution data leakage.
+- No fake email delivery confirmations.
+- No misleading dashboard statistics.
+- No nonfunctional buttons.
+- No unfinished registration workflows.
+- No unverified account bypass.
+- No exposed credentials.
+- No broken essential workflows.
+
+Create a final implementation report listing:
+
+1. Problems discovered.
+2. Problems corrected.
+3. Features improved.
+4. Security improvements.
+5. Authentication implementation.
+6. Email automation implementation.
+7. Owner Console improvements.
+8. Tests performed.
+9. Tests passed.
+10. Remaining issues.
+11. External services or credentials still requiring configuration.
+
+Clearly distinguish between features fully implemented, features tested, and features that still require external configuration.
+
+FINAL INSTRUCTION
+
+Treat SYNVORA as a real commercial SaaS product that will handle actual institutional information and real users.
+
+Do not provide superficial improvements.
+
+Investigate deeply, implement properly, test thoroughly, and verify every important workflow.
+
+Do not claim that a feature is complete simply because its interface has been created.
+
+The finished platform should be secure, reliable, understandable, professionally managed, and ready for a controlled real-world launch.
+
+Work systematically through the entire application until every major requirement has been addressed.

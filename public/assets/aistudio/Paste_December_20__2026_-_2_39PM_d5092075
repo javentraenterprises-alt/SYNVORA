@@ -1,0 +1,1165 @@
+SYNVORA — MASTER VISUAL ENGINEERING & GRAPHICS REDESIGN BRIEF
+
+NON-NEGOTIABLE INSTRUCTION
+
+Completely redesign the visual experience of the existing SYNVORA application.
+
+Do not merely change the background colour, add gradients, round some cards, or place glowing borders around existing components.
+
+Build a professional design system and implement it throughout the actual application.
+
+The target quality is comparable to leading international enterprise software products, premium financial technology dashboards, sophisticated operating systems, and high-end analytics platforms.
+
+The result must look deliberately designed by an experienced enterprise product design team.
+
+Every visual element must have a defined purpose, position, size, hierarchy, interaction, and responsive behaviour.
+
+Do not sacrifice functionality, readability, accessibility, or performance for decoration.
+
+---
+
+PART A — THE VISUAL DESIGN SYSTEM
+
+1. Establish the visual identity
+
+Create a distinctive SYNVORA design language.
+
+The visual identity should combine:
+
+- Premium enterprise software.
+- Futuristic technology.
+- Professional institutional management.
+- Advanced data visualization.
+- Elegant digital interfaces.
+- Clear and comfortable everyday usability.
+
+Avoid copying another company's interface. Use high-quality products as inspiration for design quality, not as templates.
+
+Main colour palette
+
+Use a consistent colour system:
+
+Purpose| Colour
+Main dark background| #080D19
+Secondary background| #0D1424
+Main surface| #121D30
+Elevated surface| #18263B
+Primary blue| #3478F6
+Electric cyan| #20C9E8
+Secondary violet| #8766F5
+Success| #25C98A
+Warning| #F4B84B
+Error| #F06472
+Main text| #F3F6FC
+Secondary text| #A4B1C5
+Borders| #26364D
+
+Also create a coordinated light theme with clean off-white surfaces, dark readable text, and restrained blue accents.
+
+Do not use every accent colour everywhere. Use colours according to meaning.
+
+For example:
+
+- Blue for primary actions.
+- Cyan for live information.
+- Green for successful operations.
+- Amber for warnings.
+- Red for genuine errors.
+- Violet for selected AI-related elements.
+
+2. Typography system
+
+Use a professional typography family such as Inter, Manrope, or another high-quality sans-serif already supported by the project.
+
+Define consistent typography tokens.
+
+Element| Desktop size| Mobile size
+Main page heading| 32–40px| 25–30px
+Section heading| 22–26px| 19–22px
+Card heading| 16–19px| 15–17px
+Body text| 14–16px| 14–15px
+Secondary text| 12–14px| 12–13px
+Small metadata| 11–12px| 11–12px
+
+Use proper font weights:
+
+- 400 for normal content.
+- 500 for supporting labels.
+- 600 for important headings.
+- 700 for major numbers and page titles.
+
+Do not make everything bold.
+
+Use clear line heights and sufficient contrast. Never make important information difficult to read.
+
+3. Spacing, sizing and layout
+
+Create a consistent spacing system based on 4px units.
+
+Use:
+
+- 4px for very small internal spacing.
+- 8px for compact spacing.
+- 12px for related elements.
+- 16px for normal component spacing.
+- 24px for card padding.
+- 32px for section separation.
+- 40–48px for major page separation.
+
+Use a consistent border radius system:
+
+- Small controls: 8px.
+- Inputs: 10px.
+- Cards: 14–18px.
+- Large feature panels: 20–24px.
+- Pills: fully rounded where appropriate.
+
+Do not make every component excessively rounded.
+
+Desktop layout
+
+For desktop dashboards:
+
+- Use a fixed or collapsible left sidebar.
+- Use a clear top navigation bar.
+- Use a central content canvas.
+- Use a consistent maximum content width.
+- Use a responsive grid.
+- Keep important information visible without unnecessary scrolling.
+
+Recommended desktop layout:
+
+- Sidebar: approximately 250px expanded.
+- Collapsed sidebar: approximately 76px.
+- Top navigation: approximately 68px.
+- Main content padding: approximately 28px.
+- Dashboard cards: arranged using a 12-column responsive grid.
+
+Mobile layout
+
+Do not simply shrink the desktop interface.
+
+Create a dedicated mobile experience:
+
+- Compact top bar.
+- Mobile-friendly navigation drawer or bottom navigation.
+- Properly sized touch targets.
+- Full-width cards.
+- Horizontal scrolling only where appropriate.
+- Responsive charts.
+- Collapsible filters.
+- Readable tables converted into mobile-friendly layouts.
+
+All important actions should be reachable without awkward zooming.
+
+---
+
+PART B — HOW TO BUILD THE ACTUAL GRAPHICS
+
+4. Dashboard background and visual depth
+
+Do not use a completely flat background for every dashboard.
+
+Create subtle visual depth using:
+
+1. A dark or light base surface.
+2. Slightly different surfaces for navigation and content.
+3. Very subtle gradient illumination behind important panels.
+4. Thin, low-contrast borders.
+5. Carefully controlled shadows.
+6. Small amounts of translucent layering.
+
+For dark dashboards, use a subtle radial blue illumination in selected areas rather than a bright gradient covering the whole page.
+
+For example, the background behind the main Owner Dashboard welcome area can have a subtle blue light source fading into the midnight background.
+
+Cards should appear separated from the background without looking like glowing boxes.
+
+5. Sidebar navigation
+
+Build a completely redesigned navigation system.
+
+Desktop sidebar
+
+Include:
+
+- SYNVORA product symbol and wordmark.
+- Current institution or platform identity.
+- Navigation groups.
+- Individual icons.
+- Clear active navigation state.
+- Collapsible sections.
+- User profile and account controls.
+- Theme selection.
+- Sidebar collapse button.
+
+Use a subtle active-state background with a slim coloured indicator.
+
+Each navigation item should have:
+
+- Icon.
+- Label.
+- Optional notification count.
+- Hover state.
+- Active state.
+- Keyboard focus state.
+
+Use consistent Lucide icons or the project's existing icon library.
+
+Do not use random emoji as professional dashboard icons.
+
+Mobile navigation
+
+Use a dedicated mobile navigation design.
+
+Do not squeeze the entire desktop sidebar into a narrow screen.
+
+Provide an intuitive drawer, compact top navigation, or bottom navigation according to the user's role and the number of important destinations.
+
+---
+
+PART C — MAKE THE OWNER DASHBOARD EXCEPTIONAL
+
+6. Platform Owner Command Center
+
+This is the most important visual experience in SYNVORA.
+
+It must look like an advanced technology command center, not a school administration dashboard.
+
+Design it as a carefully organized, futuristic workspace.
+
+A. Main header
+
+Create a sophisticated header with:
+
+- Personalized greeting.
+- Current date and time.
+- Platform operational status.
+- Notifications.
+- Search.
+- Account controls.
+
+Use a subtle background and a clean hierarchy.
+
+Do not place the owner's name in oversized decorative text.
+
+B. Hero command panel
+
+Create a large central hero panel.
+
+Include:
+
+- SYNVORA identity.
+- Overall platform status.
+- A concise platform overview.
+- Important operational indicators.
+- Quick action shortcuts.
+
+Use a subtle illuminated gradient behind the panel.
+
+Make the main visual element the real platform status, not decorative text.
+
+C. Platform statistics
+
+Create large, attractive metric cards for:
+
+- Total institutions.
+- Total branches.
+- Active users.
+- Total students.
+- Total staff.
+- Platform availability.
+- Pending approvals.
+- Open support tickets.
+
+Each card should include:
+
+1. A small icon.
+2. A descriptive label.
+3. A prominent numerical value.
+4. A comparison or trend if actual historical data exists.
+5. A small chart or sparkline when meaningful.
+
+Use large readable numbers.
+
+Never fabricate statistics or growth percentages.
+
+D. Analytics area
+
+Create a large analytics section.
+
+Include:
+
+- Institution growth over time.
+- User growth.
+- Branch distribution.
+- Platform activity.
+- Support ticket trends.
+- Operational performance.
+
+Use professional interactive charts.
+
+Charts should include:
+
+- Clear titles.
+- Legible axes.
+- Meaningful legends.
+- Tooltips.
+- Time filters.
+- Responsive sizing.
+- Accessible colours.
+
+Use the existing chart library if suitable. Otherwise, use a maintained library compatible with the existing framework.
+
+Do not use decorative charts containing invented data.
+
+E. Command center layout
+
+Arrange the dashboard into carefully designed sections:
+
+- Main platform overview.
+- Performance analytics.
+- Institution directory.
+- System health.
+- Support overview.
+- Security Operations Center.
+- Manasist AI panel.
+- Recent activity.
+
+Do not place every feature in an equally sized card.
+
+Use a visual hierarchy: important operational information gets more space than secondary information.
+
+7. Seven-loop visualization
+
+The seven-loop security visualization must be a major graphical feature.
+
+Do not show seven tiny static circles in the middle of an ordinary card.
+
+Build an interactive radial visualization.
+
+Structure
+
+- Seven concentric circular rings.
+- A central Core Data Vault representation.
+- Seven clearly differentiated rings.
+- Labels for each loop.
+- A legend.
+- A status indicator for each loop.
+- A detailed information panel when a loop is selected.
+
+The rings should have different subtle colours or intensities while maintaining the established design palette.
+
+Visual treatment
+
+Use:
+
+- SVG-based circular paths.
+- Precise concentric geometry.
+- Subtle luminous strokes.
+- Small animated status indicators.
+- Controlled circular motion where appropriate.
+- Smooth selection transitions.
+- A central vault icon or abstract data-core symbol.
+
+Do not use excessive spinning or flashing.
+
+Interaction
+
+When the owner selects a loop:
+
+1. Highlight the selected ring.
+2. Display its name.
+3. Display its actual operational status.
+4. Show its authorized monitoring information.
+5. Display relevant incidents if present.
+6. Show its last verified monitoring update.
+
+The visualization must connect to real backend status data.
+
+If monitoring data is unavailable, clearly display that it is unavailable instead of inventing a live status.
+
+---
+
+PART D — INSTITUTION HEAD OFFICE GRAPHICS
+
+8. Head Office Command Center
+
+Create a different visual experience from the Platform Owner dashboard.
+
+It should feel like a professional corporate headquarters managing a large network of educational institutions.
+
+Example:
+
+Fauji Foundation Schools — Head Office
+
+A. Organization identity
+
+Create a branded organization header with:
+
+- Organization logo.
+- Organization name.
+- Head Office designation.
+- Region selector.
+- Branch selector.
+- User account menu.
+
+The organization's branding must be independent from JAVENTRA and SYNVORA.
+
+B. Organization overview
+
+Create large summary panels for:
+
+- Total branches.
+- Total students.
+- Total employees.
+- Total teachers.
+- Total active principals.
+- New admissions.
+- Attendance overview.
+- Financial summaries.
+
+C. Branch visualization
+
+Create a visual branch directory.
+
+Each branch should have:
+
+- Branch name.
+- City or region.
+- Branch logo if provided.
+- Student count.
+- Staff count.
+- Attendance status.
+- Academic performance summary.
+- Operational status.
+
+Use a combination of:
+
+- Branch cards.
+- Searchable directory.
+- Region filters.
+- Map view when reliable location data is available.
+
+Make each branch card clickable.
+
+Opening a branch must navigate to its authorized branch overview.
+
+D. Branch comparison
+
+Build a proper comparison interface.
+
+Allow Head Office users to compare selected branches using:
+
+- Student enrollment.
+- Attendance.
+- Academic results.
+- Admissions.
+- Staff.
+- Financial summaries.
+- Growth over time.
+
+Use grouped bar charts, line charts, and comparison tables as appropriate.
+
+Do not use a pie chart for every comparison.
+
+E. Organization-wide reports
+
+Create professional reporting pages with:
+
+- Filter controls.
+- Date ranges.
+- Region selection.
+- Branch selection.
+- Report previews.
+- Export options.
+- Summary and detailed views.
+
+The design should make large amounts of institutional information easy to understand.
+
+---
+
+PART E — EACH DASHBOARD MUST HAVE ITS OWN DESIGN
+
+9. Institution dashboard
+
+Use an institutional management workspace.
+
+The home page should have:
+
+- Institution identity.
+- Welcome header.
+- Student overview.
+- Staff overview.
+- Attendance.
+- Admissions.
+- Examination performance.
+- Fees summary.
+- Upcoming events.
+- Pending tasks.
+- Recent notices.
+
+Use a structured grid and clear information grouping.
+
+10. Principal dashboard
+
+Design it as an executive school management workspace.
+
+Emphasize:
+
+- Institutional performance.
+- Student and staff attendance.
+- Academic results.
+- Pending approvals.
+- Staff management.
+- Parent concerns.
+- Important notices.
+- Management reports.
+
+Use executive-style analytics and clear action panels.
+
+11. Vice Principal dashboard
+
+Emphasize operational coordination.
+
+Use:
+
+- Daily schedule.
+- Attendance monitoring.
+- Teacher coordination.
+- Class performance.
+- Pending operational tasks.
+- Student concerns.
+- Timetable issues.
+- Reports.
+
+Use an efficient, action-oriented interface.
+
+12. Teacher dashboard
+
+Design it as a clean teaching workspace.
+
+Include:
+
+- Today's timetable.
+- Assigned classes.
+- Attendance action.
+- Homework.
+- Assignments.
+- Examination work.
+- Student progress.
+- Parent messages.
+- Notices.
+
+Use a friendly professional visual style.
+
+Make the most frequently used actions immediately accessible.
+
+13. Student dashboard
+
+Use a modern, simple, student-friendly interface.
+
+Include:
+
+- Welcome panel.
+- Next class.
+- Timetable.
+- Attendance.
+- Assignments.
+- Upcoming examinations.
+- Results.
+- Notices.
+- Fee information where authorized.
+
+Use clear cards, progress visualizations, and helpful reminders.
+
+Avoid overwhelming students with unnecessary management information.
+
+14. Parent dashboard
+
+Make the parent experience reassuring, simple, and highly organized.
+
+Include:
+
+- Child selector.
+- Child overview.
+- Attendance.
+- Academic performance.
+- Upcoming assignments.
+- Timetable.
+- Fee status.
+- School notices.
+- Teacher communication.
+
+Use a prominent child profile area.
+
+The parent should immediately understand the most important information about their child.
+
+15. Parent–teacher messaging graphics
+
+Build a proper messaging interface.
+
+Desktop:
+
+- Left conversation list.
+- Central conversation area.
+- Optional child/teacher information panel.
+
+Mobile:
+
+- Conversation list screen.
+- Dedicated full-screen conversation.
+- Easy back navigation.
+
+Include:
+
+- Teacher profile image where permitted.
+- Teacher name and subject.
+- Selected child.
+- Message timestamps.
+- Message bubbles.
+- Attachment previews.
+- Read status.
+- Message composer.
+- Notification indicators.
+
+Use a professional design, not a generic messaging clone.
+
+---
+
+PART F — PUBLIC WEBSITE GRAPHICS
+
+16. Public landing page
+
+The public page must look like an international software company's website.
+
+Do not make it look like a plain registration form with a logo at the top.
+
+A. Navigation header
+
+Create:
+
+- JAVENTRA logo.
+- SYNVORA product name.
+- Product navigation.
+- Features.
+- Solutions.
+- About.
+- Contact.
+- Sign in.
+- Get started.
+
+Use a clean premium header that remains accessible while scrolling.
+
+B. Hero section
+
+Build a visually impressive hero area.
+
+Left side:
+
+- Strong product headline.
+- Short, meaningful description.
+- Primary action.
+- Secondary action.
+
+Right side:
+
+- A large, custom-built SYNVORA interface preview.
+
+The preview should show actual product interface components arranged as an attractive visual composition.
+
+Do not use a random stock photograph as the main product visual.
+
+C. Product showcase
+
+Create dedicated visual showcase sections for:
+
+- Platform Owner Command Center.
+- Head Office management.
+- Institution management.
+- Teacher workspace.
+- Student portal.
+- Parent portal.
+- Nova AI.
+
+Use actual screenshots or accurate interface previews from the implemented product.
+
+D. Feature presentation
+
+Present features using:
+
+- Large editorial sections.
+- Product screenshots.
+- Diagrams.
+- Carefully designed iconography.
+- Short descriptions.
+- Clear benefits.
+
+Do not make a long page consisting only of identical three-column cards.
+
+E. Footer
+
+Create a polished footer with:
+
+- JAVENTRA identity.
+- SYNVORA links.
+- Product information.
+- Support.
+- Contact.
+- Privacy.
+- Terms.
+
+Do not expose private owner access.
+
+---
+
+PART G — AI GRAPHICS AND INFORMATION PRESENTATION
+
+17. Nova interface
+
+The Nova interface must look and feel like a sophisticated AI product.
+
+Create:
+
+- Dedicated AI workspace.
+- Clear Nova identity.
+- Clean conversation history.
+- Large readable chat area.
+- Well-designed message bubbles.
+- Elegant input area.
+- Attachment controls.
+- Streaming indicator.
+- Copy and regenerate controls.
+- Stop generation.
+- New conversation.
+
+AI response formatting
+
+Do not present information as randomly arranged text.
+
+Nova should render structured information appropriately:
+
+- Headings for sections.
+- Bullet lists for grouped information.
+- Tables for comparisons.
+- Metric cards for statistics.
+- Charts for trends.
+- Step-by-step instructions for procedures.
+- Clear warnings for important issues.
+- Source references for retrieved records.
+
+For example, if an authorized principal asks for attendance information, Nova should present:
+
+1. Report title.
+2. Date range.
+3. Total relevant students.
+4. Present and absent totals.
+5. Attendance percentage.
+6. Class-wise breakdown.
+7. Important observations.
+8. Source and last-updated information.
+
+Use actual retrieved data, not fabricated examples.
+
+AI processing visual
+
+Use a tasteful processing animation:
+
+- Subtle animated indicator.
+- Clear generating status.
+- Smooth appearance of streamed content.
+
+Never display fake system diagnostics, imaginary processing percentages, or false claims about analysis.
+
+18. Manasist AI interface
+
+Create a separate, premium private command interface for the Platform Owner.
+
+The visual style should be more advanced than Nova's interface.
+
+Include:
+
+- Private AI conversation.
+- Conversation history.
+- Large message workspace.
+- Tool activity panel.
+- Authorized data retrieval indicators.
+- Document analysis.
+- Report generation.
+- Command shortcuts.
+- Streaming.
+- Error recovery.
+
+Use an advanced but readable dark workspace.
+
+Manasist AI should never display private owner information in institutional dashboards.
+
+---
+
+PART H — GRAPHICAL COMPONENT ENGINEERING
+
+19. Build reusable design components
+
+Do not independently style every page with unrelated CSS.
+
+Create a shared component library.
+
+Include:
+
+- Buttons.
+- Inputs.
+- Select menus.
+- Search fields.
+- Cards.
+- Metric cards.
+- Tables.
+- Charts.
+- Tabs.
+- Sidebars.
+- Navigation bars.
+- Dialogs.
+- Drawers.
+- Tooltips.
+- Notifications.
+- Dropdowns.
+- Status indicators.
+- Profile components.
+- Empty states.
+- Loading skeletons.
+- Error states.
+- Pagination.
+- Date filters.
+
+Each component must have consistent:
+
+- Dimensions.
+- Typography.
+- Spacing.
+- Borders.
+- Colours.
+- Hover behaviour.
+- Focus behaviour.
+- Disabled states.
+- Mobile behaviour.
+
+Create design tokens for all shared styles.
+
+Use the existing framework and component architecture. Do not introduce a completely different framework unnecessarily.
+
+20. Motion and animation engineering
+
+Use animation to communicate interaction, not to decorate every object.
+
+Implement:
+
+- Sidebar expansion and collapse.
+- Dropdown opening.
+- Dialog appearance.
+- Page transitions.
+- Chart entrance.
+- Notification appearance.
+- Loading indicators.
+- Selected tab transitions.
+- Hover feedback.
+- Interactive radial loop selection.
+
+Recommended animation timing:
+
+- Small interactions: 120–180ms.
+- Normal transitions: 180–260ms.
+- Larger panel transitions: 250–350ms.
+
+Use smooth easing curves.
+
+Avoid:
+
+- Constantly moving backgrounds.
+- Excessive glowing effects.
+- Flashing elements.
+- Long intro animations.
+- Animations that delay navigation.
+- Heavy animations on low-end devices.
+
+Respect reduced-motion preferences.
+
+21. Professional charts and data visualization
+
+Use charts according to the information being communicated.
+
+Examples:
+
+Information| Suitable chart
+Growth over time| Line chart
+Branch comparison| Grouped bar chart
+Category distribution| Donut chart
+Attendance trends| Line or area chart
+Student performance| Bar chart
+Regional distribution| Map or grouped chart
+Operational status| Status indicators
+Detailed records| Data table
+
+Charts must:
+
+- Be readable.
+- Have meaningful labels.
+- Include tooltips.
+- Support responsive layouts.
+- Use real data.
+- Handle missing data.
+- Have accessible alternatives.
+
+Never use a chart simply to fill empty space.
+
+---
+
+PART I — LOGO AND PRODUCT ASSETS
+
+22. Official JAVENTRA logo
+
+I will upload the official JAVENTRA logo to the development platform.
+
+Use the uploaded file as the source of truth.
+
+Do not:
+
+- Recreate it with text.
+- Replace it with a generic icon.
+- Change its proportions.
+- Stretch it.
+- Apply effects that damage its identity.
+- Use it as the identity of every institution.
+
+Use suitable image sizes and formats.
+
+If multiple versions are needed, create optimized derivatives while preserving the original asset.
+
+23. SYNVORA product identity
+
+Create a separate SYNVORA product identity.
+
+The product mark should be clean, recognizable, and suitable for:
+
+- Website header.
+- Sidebar.
+- Login screens.
+- Favicon.
+- App icon.
+- Loading screen.
+- Product previews.
+
+Do not confuse the SYNVORA product identity with the JAVENTRA company logo.
+
+24. Loading, empty and error states
+
+These are important parts of professional graphics.
+
+Loading
+
+Create attractive skeleton loaders that resemble the actual content being loaded.
+
+Do not display a blank page while data loads.
+
+Empty states
+
+When there is no data, explain why and provide an appropriate action.
+
+Example:
+"No branches have been added yet."
+
+Provide an authorized action to add a branch.
+
+Error states
+
+Display clear error messages and recovery actions.
+
+Do not expose technical stack traces or private system details to ordinary users.
+
+---
+
+PART J — PERFORMANCE AND QUALITY
+
+25. High graphics without slow performance
+
+The interface must remain smooth on affordable Android devices and slower internet connections.
+
+Implement:
+
+- Optimized SVG icons.
+- Compressed images.
+- Responsive image sizes.
+- Lazy loading.
+- Code splitting.
+- Efficient rendering.
+- Virtualized large tables where necessary.
+- Optimized chart rendering.
+- Minimal unnecessary dependencies.
+- Proper caching.
+- Efficient database queries.
+- Lightweight transitions.
+
+Do not use large video backgrounds or heavy 3D scenes throughout the application.
+
+Use CSS and SVG for most interface effects.
+
+If a 3D or WebGL element is used, it must be optional, optimized, and disabled on devices that cannot handle it smoothly.
+
+The application must prioritize speed and usability over visual effects.
+
+26. Accessibility
+
+Ensure:
+
+- Strong colour contrast.
+- Readable text.
+- Keyboard navigation.
+- Visible focus indicators.
+- Accessible form labels.
+- Screen-reader-friendly controls.
+- Proper button sizes.
+- Reduced-motion support.
+- Clear error messages.
+
+A beautiful interface is not successful if users cannot comfortably operate it.
+
+---
+
+PART K — IMPLEMENTATION PROCESS
+
+27. Do not redesign everything randomly
+
+Follow this actual engineering sequence.
+
+Stage 1: Audit
+
+Inspect:
+
+- Existing pages.
+- Existing CSS.
+- Design components.
+- Framework.
+- Routing.
+- Dashboard structure.
+- Mobile behaviour.
+- Current visual problems.
+
+Identify which components should be improved or replaced.
+
+Stage 2: Design system
+
+Implement:
+
+- Colour tokens.
+- Typography.
+- Spacing.
+- Grid.
+- Components.
+- Navigation.
+- Responsive breakpoints.
+- Motion rules.
+
+Do not begin by decorating individual pages before the design system exists.
+
+Stage 3: Build the visual prototypes
+
+First implement and review:
+
+1. Public landing page.
+2. Platform Owner dashboard.
+3. Head Office dashboard.
+4. Institution dashboard.
+5. Principal dashboard.
+6. Vice Principal dashboard.
+7. Teacher dashboard.
+8. Student dashboard.
+9. Parent dashboard.
+10. Nova interface.
+11. Manasist AI interface.
+
+These are separate interface experiences, even though some share reusable components.
+
+Stage 4: Implement actual functionality
+
+Connect all visual components to real backend operations.
+
+Do not leave fake buttons or sample-only charts.
+
+Stage 5: Test actual screens
+
+Take screenshots at these approximate viewport sizes:
+
+- 360 × 800 mobile.
+- 390 × 844 mobile.
+- 768 × 1024 tablet.
+- 1024 × 768 laptop.
+- 1440 × 900 desktop.
+- 1920 × 1080 large desktop.
+
+Inspect each screen for:
+
+- Overflow.
+- Misalignment.
+- Small text.
+- Broken layouts.
+- Overlapping elements.
+- Inconsistent spacing.
+- Poor chart scaling.
+- Unusable navigation.
+
+Stage 6: Visual quality review
+
+Do not declare the work finished merely because the pages load.
+
+Review the actual rendered application.
+
+Compare the result against the design system and correct weak sections.
+
+If a page still looks like a generic template, redesign it again.
+
+Stage 7: Performance review
+
+Test:
+
+- Initial loading.
+- Navigation speed.
+- Scrolling.
+- Animations.
+- Charts.
+- Large datasets.
+- Mobile responsiveness.
+- Slow connections.
+
+Fix performance problems before release.
+
+---
+
+FINAL ACCEPTANCE REQUIREMENTS
+
+The redesign is not complete until all of the following are true:
+
+1. The landing page looks like a premium international SaaS website.
+2. The Owner Dashboard looks like a sophisticated technology command center.
+3. The Head Office dashboard provides a clear organization-wide management experience.
+4. All eight user categories have distinct dashboard experiences.
+5. The seven security loops are presented as a large interactive visualization.
+6. Charts and analytics are professional and readable.
+7. The uploaded JAVENTRA logo is correctly used.
+8. SYNVORA has its own product identity.
+9. The mobile design is intentionally built, not merely squeezed down.
+10. The interface works smoothly on affordable Android devices.
+11. Nova presents information in a structured and understandable format.
+12. Manasist AI has its own premium private workspace.
+13. All displayed information is connected to real data.
+14. No fake statistics, placeholder identities, or non-functional buttons remain.
+15. Existing working application functionality and data are preserved.
+
+IMPORTANT FINAL COMMAND:
+
+Do not respond by merely explaining what a premium design would look like. Implement the actual visual components, layouts, styles, animations, charts, and responsive behaviour in the existing application.
+
+Show the finished rendered screens and verify them.
+
+The goal is not to make SYNVORA look slightly better than the current version.
+
+The goal is to make SYNVORA look and feel like a serious, internationally competitive enterprise software product.
+
+SYNVORA — One Platform. Complete Control.
